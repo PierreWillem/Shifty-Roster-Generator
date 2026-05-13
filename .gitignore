@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.venv/
+.vscode/
+.DS_Store
+*.sqlite3
+*.db
+/.pytest_cache/
+/.mypy_cache/
+/logs/
+/data/
+/backups/
+/node_modules/
+.idea/
